@@ -1,102 +1,104 @@
 # Hi, I'm Richa Pandey 👋
 
-### B.Tech CSE (AI) | Software Engineering | AI/ML
+### AI/ML Engineer Aspirant | Machine Learning | Generative AI | Python Backend Development
 
-I'm a Computer Science student interested in building **backend systems, AI-powered applications, and practical machine learning solutions**.
+I'm a Computer Science and Engineering undergraduate specializing in Artificial Intelligence, interested in building practical machine learning applications, AI-powered products, and reliable backend systems.
 
-I enjoy turning ideas into working software while continuously improving my problem-solving and engineering skills.
+I enjoy working across the AI development lifecycle — from data processing and model evaluation to API development and integrating AI capabilities into applications.
 
----
-
-## 🚀 What I'm Currently Working On
-
-* 🔧 Building backend applications with **Django and FastAPI**
-* 🤖 Exploring **Generative AI, RAG, and AI-powered applications**
-* 🧠 Strengthening **Java and Data Structures & Algorithms**
-* 🗄️ Learning better backend architecture, databases, APIs, and software engineering practices
+- 🎓 B.Tech CSE (Artificial Intelligence), Babu Banarasi Das University — 2027
+- 🤖 Interested in Machine Learning, Generative AI, and applied AI engineering
+- 💻 Building AI-powered applications using Python and FastAPI
+- 🌱 Strengthening my knowledge of ML engineering, software architecture, and DSA
+- 💼 Open to AI/ML internships and entry-level engineering opportunities
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Projects
 
-**Languages**
+### 1. [VentureLens — AI-Powered Investment Intelligence Platform](https://github.com/rgit1805/VentureLens)
 
-`Java` `Python` `JavaScript` `SQL`
+A full-stack investment due-diligence platform designed to help analysts work with startup information and documents through evidence-grounded retrieval.
 
-**Backend**
+- Built backend services and REST APIs using FastAPI.
+- Developed document-processing workflows for PDF, DOCX, and TXT files.
+- Implemented embedding generation, vector storage, and startup-scoped retrieval using PostgreSQL and pgvector.
+- Developed document-grounded question-answering workflows with citation validation and evidence-based abstention.
+- Built an authenticated analyst workspace using Next.js and TypeScript.
 
-`Django` `FastAPI` `REST APIs`
+**Technologies:** Python · FastAPI · PostgreSQL · pgvector · SQLAlchemy · Alembic · Gemini · Celery · Redis · Next.js
 
-**AI / ML**
+### 2. [NexusAI / AI Tutor — AI-Powered Learning Platform](https://github.com/rgit1805/AI_Tutor)
 
-`Machine Learning` `Scikit-learn` `LLMs` `RAG`
+An AI-assisted learning application designed to support personalized learning through intelligent tutoring, quizzes, study planning, and progress tracking.
 
-**Data & Databases**
+- Developed backend functionality using FastAPI and SQLAlchemy.
+- Integrated Google Gemini for AI-assisted doubt solving and learning workflows.
+- Integrated Hugging Face capabilities for NLP-related learning features.
+- Implemented a Random Forest-based student-performance prediction component.
+- Developed quiz, study-plan, and learner-progress functionality.
 
-`Pandas` `NumPy` `PostgreSQL` `SQLite`
+**Technologies:** Python · FastAPI · SQLAlchemy · SQLite · Google Gemini · Hugging Face · scikit-learn
 
-**Tools**
+### 3. [Fortress — Credit Card Fraud Detection](https://github.com/rgit1805/Credit-Card-Fraud-Detection)
 
-`Git` `GitHub` `VS Code`
+An end-to-end machine learning application for identifying potentially fraudulent credit card transactions and explaining model predictions.
 
----
+- Developed an XGBoost-based fraud-classification pipeline.
+- Worked with a highly imbalanced dataset containing 284,807 transactions and 492 fraudulent cases.
+- Evaluated model performance using precision, recall, F1-score, ROC-AUC, and confusion matrix.
+- Integrated SHAP for model explainability.
+- Exposed predictions through FastAPI and an interactive Streamlit dashboard.
 
-## 📌 Featured Projects
-
-### 🏢 Enterprise Workflow Automation System
-
-A backend-focused platform for designing and executing business workflows, with a focus on organizations, workflow management, and scalable backend architecture.
-
-**Focus:** Django • Backend Development • APIs • SaaS Architecture
-
-### 🤖 AI Tutor
-
-An AI-powered learning application designed to provide personalized learning support, intelligent assistance, and progress-oriented features.
-
-**Focus:** AI • LLMs • Web Development
-
-### 🔐 Credit Card Fraud Detection
-
-A machine learning project focused on identifying potentially fraudulent credit card transactions and exposing predictions through an application interface.
-
-**Focus:** Machine Learning • Python • FastAPI
-
-### 📚 AI Knowledge Assistant
-
-A retrieval-augmented AI application designed to answer questions using relevant knowledge retrieved from a document collection.
-
-**Focus:** RAG • LLMs • Vector Search
+**Technologies:** Python · XGBoost · scikit-learn · Pandas · NumPy · SHAP · FastAPI · Streamlit
 
 ---
 
-## 🎯 Current Goals
+## 🛠️ Technical Skills
 
-* Build production-oriented backend applications
-* Strengthen Java and DSA problem solving
-* Develop deeper understanding of software architecture
-* Build practical AI/ML systems
-* Write cleaner, tested, and maintainable code
+**Programming Languages**
+
+`Python` `Java` `SQL` `JavaScript`
+
+**Machine Learning & Data Science**
+
+`scikit-learn` `XGBoost` `Random Forest` `Pandas` `NumPy` `Feature Engineering` `Model Evaluation` `SHAP`
+
+**Generative AI & NLP**
+
+`LLMs` `RAG` `LangChain` `Sentence Transformers` `Google Gemini` `Hugging Face`
+
+**Backend & Databases**
+
+`FastAPI` `REST APIs` `SQLAlchemy` `PostgreSQL` `SQLite` `pgvector`
+
+**Tools & Platforms**
+
+`Git` `GitHub` `VS Code` `Streamlit` `Celery` `Redis`
+
+**Computer Science Fundamentals**
+
+`Data Structures & Algorithms` `Object-Oriented Programming` `DBMS` `Operating Systems` `Computer Networks`
+
+---
+
+## 🎯 Current Focus
+
+- Building reliable and practical AI/ML applications.
+- Improving my understanding of ML engineering and model evaluation.
+- Exploring retrieval-augmented generation and LLM application development.
+- Strengthening backend architecture, API design, and database fundamentals.
+- Practicing problem-solving and Data Structures & Algorithms.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in **software engineering, backend development, AI/ML, and building useful products**.
-  
-• richapandey03.vaar@gmail.com
+I'm interested in collaborating on meaningful AI/ML projects, learning from engineering teams, and contributing to practical software solutions.
 
+- **Email:** richapandey03.vaar@gmail.com
+- **LinkedIn:** [Richa Pandey](https://linkedin.com/in/richa-pandey-716363308)
+- **GitHub:** [@rgit1805](https://github.com/rgit1805)
 
-<!--
-**rgit1805/rgit1805** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Open to AI/ML Engineer internships and entry-level opportunities across India.*
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
